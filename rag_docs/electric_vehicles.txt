@@ -1,0 +1,19 @@
+Electric Vehicles and Transportation
+
+Electric vehicles (EVs) use electric motors powered by rechargeable batteries instead of internal combustion engines.
+
+Types of EVs:
+- Battery Electric Vehicles (BEVs): Fully electric
+- Plug-in Hybrid Electric Vehicles (PHEVs): Electric + gasoline backup
+- Hybrid Electric Vehicles (HEVs): Small electric motor assists gasoline engine
+
+Advantages:
+- Zero tailpipe emissions
+- Lower operating costs
+- Quiet operation
+- Instant torque and acceleration
+
+Challenges:
+- Limited driving range (improving)
+- Charging infrastructure development
+- Higher upfront costs (decreasing)
